@@ -18,7 +18,7 @@
   };
 
   var THEMES = {
-    light: { bg: '#FFFFFF', name: '#0B3A54', title: '#5E86A6', text: '#0F4A63', sep: '#A9BCC6', divider: '#CFE6EE' },
+    light: { bg: '#FFFFFF', name: '#0B3A54', title: '#4E7796', text: '#0F4A63', sep: '#A9BCC6', divider: '#CFE6EE' },
     dark:  { bg: '#002442', name: '#FFFFFF', title: '#6DB5E6', text: '#E8F2F8', sep: '#9DBBD0', divider: '#17B3CE' }
   };
 
